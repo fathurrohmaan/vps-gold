@@ -1,0 +1,107 @@
+#!/bin/bash
+# My Telegram : https://t.me/sampiiiiu
+# ==========================================
+# Color
+RED='\033[0;31m'
+NC='\033[0m'
+GREEN='\033[0;32m'
+ORANGE='\033[0;33m'
+BLUE='\033[0;34m'
+PURPLE='\033[0;35m'
+CYAN='\033[0;36m'
+LIGHT='\033[0;37m'
+# ==========================================
+CHATID="8136011156:AAHfCJ2SkGnZ_OuxoLzpaeG2n782hhR4XIc"
+KEY="7329653306"
+TIME="10"
+URL="https://api.telegram.org/bot$KEY/sendMessage"
+clear
+IP=$(curl -sS ipv4.icanhazip.com)
+domain=$(cat /etc/xray/domain)
+date=$(date +"%Y-%m-%d")
+clear
+# Menampilkan pesan informasi
+echo "Mohon Menunggu, Proses Backup sedang berlangsung !!"
+
+# Hapus folder backup lama dan buat ulang
+test -d /root/backup && rm -rf /root/backup
+mkdir -p /root/backup
+
+# Fungsi untuk menyalin file jika ada
+copy_file() {
+    [ -f "$1" ] && cp "$1" "$2"
+}
+
+# Fungsi untuk menyalin folder jika ada
+copy_dir() {
+    [ -d "$1" ] && cp -r "$1" "$2"
+}
+
+# Menyalin file konfigurasi
+copy_file /etc/passwd /root/backup/
+copy_file /etc/group /root/backup/
+copy_file /etc/shadow /root/backup/
+copy_file /etc/gshadow /root/backup/
+copy_file /etc/crontab /root/backup/
+copy_file /etc/vmess/.vmess.db /root/backup/
+copy_file /etc/ssh/.ssh.db /root/backup/
+copy_file /etc/vless/.vless.db /root/backup/
+copy_file /etc/trojan/.trojan.db /root/backup/
+copy_file /etc/bot/.bot.db /root/backup/
+
+# Menyalin folder konfigurasi
+copy_dir /etc/kyt/limit /root/backup/
+copy_dir /etc/limit /root/backup/qt/
+copy_dir /etc/vmess /root/backup/
+copy_dir /etc/trojan /root/backup/
+copy_dir /etc/vless /root/backup/
+copy_dir /etc/slowdns /root/backup/
+copy_dir /var/lib/kyt/ /root/backup/kyt
+copy_dir /etc/xray /root/backup/xray
+copy_dir /var/www/html/ /root/backup/html
+
+# Kembali ke direktori root
+cd /root
+zip -r $IP.zip backup > /dev/null 2>&1
+zip -r $IP-$date.zip backup > /dev/null 2>&1
+rclone copy /root/$IP-$date.zip dr:backup/
+url=$(rclone link dr:backup/$IP-$date.zip)
+id=(`echo $url | grep '^https' | cut -d'=' -f2`)
+link="https://drive.google.com/u/4/uc?id=${id}&export=download"
+echo -e "
+Detail Backup 
+==================================
+IP VPS        : $IP
+Link Backup   : $link
+Tanggal       : $date
+==================================
+" | mail -s "Backup Data" $email
+rm -rf /root/backup
+rm -r /root/$IP-$date.zip
+clear
+curl -F chat_id="$CHATID" -F document=@"$IP.zip" -F caption="◇━━━━━━━━━━━━━━◇
+   ⚠️BACKUP NOTIF⚠️
+     Detail Backup VPS
+◇━━━━━━━━━━━━━━◇
+IP VPS  : ${IP} 
+DOMAIN  : ${domain}
+Tanggal : $date
+◇━━━━━━━━━━━━━━◇
+Link Backup   : $link
+◇━━━━━━━━━━━━━━◇
+Silahkan copy Link dan restore di VPS baru
+BY BOT : @Newbie_Store24" https://api.telegram.org/bot$KEY/sendDocument &> /dev/null
+echo ""
+rm -r /root/$IP.zip
+clear
+echo -e "
+Detail Backup 
+==================================
+IP VPS        : $IP
+Link Backup   : $link
+Tanggal       : $date
+==================================
+"
+echo "Silahkan copy Link dan restore di VPS baru"
+echo ""
+

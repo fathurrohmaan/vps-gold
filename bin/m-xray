@@ -1,0 +1,408 @@
+#!/bin/bash
+
+BlueCyan='\e[5;36m'
+Xark='\e[0m'
+ungu='\033[0;35m'
+yellow='\e[33m'
+WhiteBe='\e[5;37m'
+GreenBe='\e[5;32m'
+BlueCyan='\e[5;36m'
+Xark='\e[0m'
+r="\033[1;91m"
+BG_BLU="\033[44;1m" # BG BIRU
+GREN="\033[92m"
+clear
+
+function baris_panjang() {
+  echo -e "${BlueCyan} ———————————————————————————————————————${Xark}"
+}
+function ATAS() {
+  echo -e     " ${BG_BLU}                  XRAY                 ${Xark} "
+}
+function xVMESS() {
+  echo -e     " ${BG_BLU}               XRAY VMESS              ${Xark} "
+}
+function xVLESS() {
+  echo -e     " ${BG_BLU}               XRAY VLESS              ${Xark} "
+}
+function xTROJAN() {
+  echo -e     " ${BG_BLU}               XRAY TROJAN              ${Xark} "
+}
+
+# Banner utama
+function Banner() {
+  baris_panjang
+  ATAS
+  baris_panjang
+}
+
+# Fungsi cek user login
+function Cek_User_Login() {
+  # Menampilkan output dari cek-vme
+  cek-vme
+}
+
+# Fungsi list member
+function List_Member() {
+  # Menampilkan output dari member-xray
+  member-vme
+}
+
+# Fungsi untuk membuat akun
+function Create_Account() {
+  clear
+  baris_panjang
+  echo -e "  1.)  Create Account Vmess"
+  echo -e "  2.)  Create Account Vless"
+  echo -e "  3.)  Create Account Trojan"
+  echo -e "  x.)  Back to Main Menu"
+  baris_panjang
+  read -p "Select Account Type [1-3 or x] : " pilih_akun
+  case $pilih_akun in
+    1) clear ; Create_Vmess ;;   # Create Vmess Account
+    2) clear ; Create_Vless ;;   # Create Vless Account
+    3) clear ; Create_Trojan ;;  # Create Trojan Account
+    x) clear ; Main_Menu ;;           # Kembali ke menu utama
+    *) echo "Invalid Option!" ; Create_Account ;; # Jika input tidak valid
+  esac
+}
+
+# Menu untuk create Vmess Account
+function Create_Vmess() {
+  clear
+add-vme
+}
+
+# Menu untuk create Vless Account
+function Create_Vless() {
+  clear
+add-vle
+}
+
+# Menu untuk create Trojan Account
+function Create_Trojan() {
+  clear
+add-tro
+}
+function Trial_Account() {
+  clear
+  baris_panjang
+  echo -e "  1.)  Trial Account Vmess"
+  echo -e "  2.)  Trial Account Vless"
+  echo -e "  3.)  Trial Account Trojan"
+  echo -e "  x.)  Back to Main Menu"
+  baris_panjang
+  read -p "Select Account Type [1-3 or x] : " pilih_akun
+  case $pilih_akun in
+    1) clear ; Trial_Vmess ;;   # Create Vmess Account
+    2) clear ; Trial_Vless ;;   # Create Vless Account
+    3) clear ; Trial_Trojan ;;  # Create Trojan Account
+    x) clear ; Main_Menu ;;           # Kembali ke menu utama
+    *) echo "Invalid Option!" ; Trial_Account ;; # Jika input tidak valid
+  esac
+}
+
+# Menu untuk create Vmess Account
+function Trial_Vmess() {
+  clear
+trial-vme
+}
+
+# Menu untuk create Vless Account
+function Trial_Vless() {
+  clear
+trial-vle
+}
+
+# Menu untuk create Trojan Account
+function Trial_Trojan() {
+  clear
+trial-tro
+}
+function Delete_Account() {
+  clear
+  baris_panjang
+  echo -e "  1.)  Delete Account Vmess"
+  echo -e "  2.)  Delete Account Vless"
+  echo -e "  3.)  Delete Account Trojan"
+  echo -e "  x.)  Back to Main Menu"
+  baris_panjang
+  read -p "Select Account Type [1-3 or x] : " pilih_akun
+  case $pilih_akun in
+    1) clear ; Delete_Vmess ;;   # Create Vmess Account
+    2) clear ; Delete_Vless ;;   # Create Vless Account
+    3) clear ; Delete_Trojan ;;  # Create Trojan Account
+    x) clear ; Main_Menu ;;           # Kembali ke menu utama
+    *) echo "Invalid Option!" ; Delete_Account ;; # Jika input tidak valid
+  esac
+}
+
+# Menu untuk create Vmess Account
+function Delete_Vmess() {
+  clear
+del-vme
+}
+
+# Menu untuk create Vless Account
+function Delete_Vless() {
+  clear
+del-vle
+}
+
+# Menu untuk create Trojan Account
+function Delete_Trojan() {
+  clear
+del-tro
+}
+
+function Renew_Account() {
+  clear
+  baris_panjang
+  echo -e "  1.)  Renew Account Vmess"
+  echo -e "  2.)  Renew Account Vless"
+  echo -e "  3.)  Renew Account Trojan"
+  echo -e "  x.)  Back to Main Menu"
+  baris_panjang
+  read -p "Select Account Type [1-3 or x] : " pilih_akun
+  case $pilih_akun in
+    1) clear ; Renew_Vmess ;;   # Create Vmess Account
+    2) clear ; Renew_Vless ;;   # Create Vless Account
+    3) clear ; Renew_Trojan ;;  # Create Trojan Account
+    x) clear ; Main_Menu ;;           # Kembali ke menu utama
+    *) echo "Invalid Option!" ; Renew_Account ;; # Jika input tidak valid
+  esac
+}
+
+# Menu untuk create Vmess Account
+function Renew_Vmess() {
+  clear
+renew-vme
+}
+
+# Menu untuk create Vless Account
+function Renew_Vless() {
+  clear
+renew-vle
+}
+
+# Menu untuk create Trojan Account
+function Renew_Trojan() {
+  clear
+renew-tro
+}
+
+# Menu untuk Check Config Account
+function Check_Config_Account() {
+  clear
+  baris_panjang
+  echo -e "  1.)  Check Config Account Vmess"
+  echo -e "  2.)  Check Config Account Vless"
+  echo -e "  3.)  Check Config Account Trojan"
+  echo -e "  x.)  Back to Main Menu"
+  baris_panjang
+  read -p "Select Account Type [1-3 or x] : " pilih_akun
+  case $pilih_akun in
+    1) clear ; check-vme ;;   # Check Vmess Account Config
+    2) clear ; check-vle ;;   # Check Vless Account Config
+    3) clear ; check-tro ;;  # Check Trojan Account Config
+    x) clear ; Main_Menu ;;           # Kembali ke menu utama
+    *) echo "Invalid Option!" ; Check_Config_Account ;; # Jika input tidak valid
+  esac
+}
+
+# Menu untuk Recovery Account
+function Recovery_Account() {
+  clear
+  baris_panjang
+  echo -e "  1.)  Recover Account Vmess"
+  echo -e "  2.)  Recover Account Vless"
+  echo -e "  3.)  Recover Account Trojan"
+  echo -e "  x.)  Back to Main Menu"
+  baris_panjang
+  read -p "Select Account Type [1-3 or x] : " pilih_akun
+  case $pilih_akun in
+    1) clear ; recover-vm ;;   # Recover Vmess Account
+    2) clear ; recover-vl ;;   # Recover Vless Account
+    3) clear ; recover-tr ;;  # Recover Trojan Account
+    x) clear ; Main_Menu ;;           # Kembali ke menu utama
+    *) echo "Invalid Option!" ; Recovery_Account ;; # Jika input tidak valid
+  esac
+}
+
+# Menu untuk Edit Limit IP Account
+function Edit_Limit_IP() {
+  clear
+  baris_panjang
+  echo -e "  1.)  Edit Limit IP Vmess"
+  echo -e "  2.)  Edit Limit IP Vless"
+  echo -e "  3.)  Edit Limit IP Trojan"
+  echo -e "  x.)  Back to Main Menu"
+  baris_panjang
+  read -p "Select Account Type [1-3 or x] : " pilih_akun
+  case $pilih_akun in
+    1) clear ; Edit_Limit_Vmess_IP ;;   # Edit Vmess IP Limit
+    2) clear ; Edit_Limit_Vless_IP ;;   # Edit Vless IP Limit
+    3) clear ; Edit_Limit_Trojan_IP ;;  # Edit Trojan IP Limit
+    x) clear ; Main_Menu ;;              # Kembali ke menu utama
+    *) echo "Invalid Option!" ; Edit_Limit_IP ;; # Jika input tidak valid
+  esac
+}
+
+# Menu untuk Edit Limit Bandwidth Account
+function Edit_Limit_Bandwidth() {
+  clear
+  baris_panjang
+  echo -e "  1.)  Edit Bandwidth Limit Vmess"
+  echo -e "  2.)  Edit Bandwidth Limit Vless"
+  echo -e "  3.)  Edit Bandwidth Limit Trojan"
+  echo -e "  x.)  Back to Main Menu"
+  baris_panjang
+  read -p "Select Account Type [1-3 or x] : " pilih_akun
+  case $pilih_akun in
+    1) clear ; Edit_Vmess_Bandwidth ;;   # Edit Vmess Bandwidth Limit
+    2) clear ; Edit_Vless_Bandwidth ;;   # Edit Vless Bandwidth Limit
+    3) clear ; Edit_Trojan_Bandwidth ;;  # Edit Trojan Bandwidth Limit
+    x) clear ; Main_Menu ;;               # Kembali ke menu utama
+    *) echo "Invalid Option!" ; Edit_Limit_Bandwidth ;; # Jika input tidak valid
+  esac
+}
+
+# Menu untuk Lock Account
+function Lock_Account() {
+  clear
+  baris_panjang
+  echo -e "  1.)  Lock Account Vmess"
+  echo -e "  2.)  Lock Account Vless"
+  echo -e "  3.)  Lock Account Trojan"
+  echo -e "  x.)  Back to Main Menu"
+  baris_panjang
+  read -p "Select Account Type [1-3 or x] : " pilih_akun
+  case $pilih_akun in
+    1) clear ; Lock_Vmess ;;   # Lock Vmess Account
+    2) clear ; Lock_Vless ;;   # Lock Vless Account
+    3) clear ; Lock_Trojan ;;  # Lock Trojan Account
+    x) clear ; Main_Menu ;;    # Kembali ke menu utama
+    *) echo "Invalid Option!" ; Lock_Account ;; # Jika input tidak valid
+  esac
+}
+
+# Menu untuk Unlock Account
+function Unlock_Account() {
+  clear
+  baris_panjang
+  echo -e "  1.)  Unlock Account Vmess"
+  echo -e "  2.)  Unlock Account Vless"
+  echo -e "  3.)  Unlock Account Trojan"
+  echo -e "  x.)  Back to Main Menu"
+  baris_panjang
+  read -p "Select Account Type [1-3 or x] : " pilih_akun
+  case $pilih_akun in
+    1) clear ; Unlock_Vmess ;;   # Unlock Vmess Account
+    2) clear ; Unlock_Vless ;;   # Unlock Vless Account
+    3) clear ; Unlock_Trojan ;;  # Unlock Trojan Account
+    x) clear ; Main_Menu ;;      # Kembali ke menu utama
+    *) echo "Invalid Option!" ; Unlock_Account ;; # Jika input tidak valid
+  esac
+}
+
+# Menu untuk masing-masing jenis akun (Lock, Unlock, Edit Limit, dsb.)
+# Sesuaikan dengan command atau script yang diperlukan seperti add-vme, del-vme, dll.
+function Lock_Vmess() {
+  clear
+  lock-vm
+}
+
+function Unlock_Vmess() {
+  clear
+  unlock-vm
+}
+
+function Lock_Vless() {
+  clear
+  lock-vl
+}
+
+function Unlock_Vless() {
+  clear
+  unlock-vl
+}
+
+function Lock_Trojan() {
+  clear
+  lock-tr
+}
+
+function Unlock_Trojan() {
+  clear
+  unlock-tr
+}
+
+function Edit_Limit_Vmess_IP() {
+  clear
+  ganti-ip-vmess
+}
+
+function Edit_Limit_Vless_IP() {
+  clear
+  ganti-ip-vless
+}
+
+function Edit_Limit_Trojan_IP() {
+  clear
+  ganti-ip-trojan
+}
+
+function Edit_Vmess_Bandwidth() {
+  clear
+  change-vmess-qouta
+}
+
+function Edit_Vless_Bandwidth() {
+  clear
+  change-vless-qouta
+}
+
+function Edit_Trojan_Bandwidth() {
+  clear
+  trojan-qouta
+}
+
+# Main Menu
+function Main_Menu() {
+  ATAS
+  baris_panjang
+echo -e "  1.)  Cek User Login"
+echo -e "  2.)  List Member"
+echo -e "  3.)  Create Account"
+echo -e "  4.)  Trial Account"
+echo -e "  5.)  Delete Account"
+echo -e "  6.)  Renew Account"
+echo -e "  7.)  Check Config Account"
+echo -e "  8.)  Recovery Account"
+echo -e "  9.)  Edit Limit IP Account"
+echo -e " 10.)  Edit Limit Bandwidth Account"
+echo -e " 11.)  Lock Account"
+echo -e " 12.)  Unlock Account"
+echo -e "  x.)  Exit"
+  baris_panjang
+  read -p "Select Option [1-12 or x] : " main_menu_option
+  case $main_menu_option in
+    1) clear ; Cek_User_Login ;;    # Cek User Login
+    2) clear ; List_Member ;;       # List Member
+    3) clear ; Create_Account ;;    # Langsung menuju menu pembuatan akun
+    4) clear ; Trial_Account ;;        # Pilih jenis akun
+    5) clear ; Delete_Account ;;   # Delete Account Trojan
+    6) clear ; Renew_Account ;;    # Renew Account Trojan
+    7) clear ; Check_Config_Account ;;    # Check Config Account Trojan
+    8) clear ; Recovery_Account ;;         # Recovery Account Trojan
+    9) clear ; Edit_Limit_IP ;;        # Edit Limit IP Account Trojan
+    10) clear ; Edit_Limit_Bandwidth ;; # Edit Limit Bandwidth Account Trojan
+    11) clear ; Lock_Account ;;     # Lock Account Trojan
+    12) clear ; Unlock_Account ;;   # Unlock Account Trojan
+    x) exit ;;                      # Exit
+    *) echo "Invalid Option!" ; Main_Menu ;; # Kembali ke menu utama jika input tidak valid
+  esac
+}
+
+# Menampilkan banner dan memilih menu utama
+Main_Menu

@@ -1,0 +1,11 @@
+[Unit]
+Description=Simple kyt - @kyt
+After=network.target
+
+[Service]
+WorkingDirectory=/usr/bin
+ExecStart=/usr/bin/kyt_env/bin/python3 -m kyt
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
