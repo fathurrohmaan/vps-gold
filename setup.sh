@@ -11,7 +11,7 @@ SRC_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 echo "=== Memasang paket inti ==="
 apt-get update -y
 DEBIAN_FRONTEND=noninteractive apt-get install -y \
-    nginx haproxy dropbear curl wget unzip socat jq net-tools openssl
+    nginx haproxy dropbear curl wget unzip socat jq net-tools openssl lolcat vnstat
 
 echo "=== Menyiapkan direktori & domain ==="
 mkdir -p /etc/xray /var/log/xray /etc/nginx/conf.d /var/www/html /var/lib
@@ -104,3 +104,11 @@ for svc in ssh dropbear nginx haproxy xray ws ws-ovpn badvpn1 badvpn2 badvpn3 ud
 done
 
 echo "=== Selesai! Ketik 'menu' untuk membuka panel ==="
+
+
+systemctl enable --now vnstat >/dev/null 2>&1 || true
+mkdir -p /opt /root/.config
+[ -s /opt/.ver ] || echo "1.6" > /opt/.ver
+touch /root/.bashrc
+sed -i '/\[\[ \$- == \*i\* \]\] && menu/d; /\/root\/repo_baru\/bin\/welcome/d' /root/.bashrc
+echo '/root/repo_baru/bin/welcome' >> /root/.bashrc

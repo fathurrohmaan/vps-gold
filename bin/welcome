@@ -180,9 +180,9 @@ else
 bwkmrn=${kemarin2}
 fi
 if [[ $bwkmrn == "" ]]; then
-bwkmrn1="NEWVPS "
+bwkmrn1="0 KB"
 else
-bwkmrn1=${bwkmrn}
+if [[ -z "$bwkmrn" || "$bwkmrn" == *"NEWVPS"* || "$bwkmrn" == *"Not enough"* ]]; then bwkmrn1="0 KB"; else bwkmrn1="$bwkmrn"; fi
 fi
 hariini2=$(vnstat -d | grep -w "${hariini}" | awk '{print $8" "substr ($9 ,1 ,1) substr ($9 ,3 ,1)}') 
 hariini3=$(vnstat -d | grep -w "${hariini1}" | awk '{print $8" "substr ($9 ,1 ,1) substr ($9 ,3 ,1)}') 
