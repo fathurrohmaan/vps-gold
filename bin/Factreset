@@ -103,7 +103,7 @@ TEXT="
 <b>Link Backup   :</b> $link
 ◇━━━━━━━━━━━━━━◇
 Silahkan copy Link dan restore di VPS baru
-BY BOT : @Newbie_Store24
+BY BOT : @
 "
 curl -s --max-time $TIME -d "chat_id=$CHATID&disable_web_page_preview=1&text=$TEXT&parse_mode=html" $URL >/dev/null
 echo ""
@@ -206,7 +206,7 @@ echo -e "   \e[1;32m  WELCOME TO RESET FACTORY $NC"
 echo -e "   ${BLUE}_______________________________$NC"
 echo ""
 read -p "   VERIFIKASI ADMIN :   " host11
-if [[ $host11 = 123@Newbie ]]; then
+if [[ $host11 = 123@ ]]; then
 clear
 echo ""
 echo -e "   ${BLUE}_______________________________$NC"
@@ -262,7 +262,7 @@ clear
     echo -e "     \033[0;33mBuy access permissions for scripts\033[0m"
     echo -e "             \033[0;33mContact Admin :\033[0m"
     echo -e "      \033[2;32mWhatsApp\033[0m wa.me/6282326322300"
-	echo -e "      \033[2;32mTelegram\033[0m t.me/Newbie_Store24"
+	echo -e "      \033[2;32mTelegram\033[0m t.me/"
     echo -e "\033[1;93m────────────────────────────────────────────\033[0m"
 	echo ""
 	echo -e "	\033[0;33mKembali Ke Menu Dalam 3 Detik\033[0m"

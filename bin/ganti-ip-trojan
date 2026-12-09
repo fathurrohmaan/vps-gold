@@ -17,7 +17,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}            $nama      ${Xark} "
@@ -69,7 +69,7 @@ clear
 }
 
 
-Newbie_Banner
+_Banner
 baris_panjang
     echo -e "${yellow}  Username   exp   ${Xark}" 
 baris_panjang
@@ -98,7 +98,7 @@ echo ""
   if [ -z "$new_iplimit" ]; then
 
 
-Newbie_Banner
+_Banner
 baris_panjang
     echo ""
     echo -e "${Red} Sorry ${Xarrk} "
@@ -112,7 +112,7 @@ baris_panjang
     
   else
 echo "$new_iplimit" > "$limit_file"
-Newbie_Banner
+_Banner
     echo -e "${GreenBe} Succesfully ${Xark} "
 echo ""
     echo -e "${KUNING} New Ip     : $new_iplimit ${Xark} "
@@ -124,7 +124,7 @@ Sc_Credit
 
   fi
 else
-Newbie_Banner
+_Banner
 baris_panjag
 echo ""
   echo -e "${Cyan} File IP tidak ditemukan untuk : $user ${Xark} "

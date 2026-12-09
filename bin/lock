@@ -25,7 +25,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}           $nama      ${Xark} "
@@ -110,7 +110,7 @@ if [ $? -eq 0 ]; then
 # proses mengganti passwordnya
 passwd -l $username
 clear
-Newbie_Banner
+_Banner
   echo " "
   baris_panjang
   echo -e "${GreenBe} Succesfully ${Xark} "

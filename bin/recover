@@ -41,7 +41,7 @@ checking_sc() {
     echo -e "     \033[0;33mBuy access permissions for scripts\033[0m"
     echo -e "             \033[0;33mContact Admin :\033[0m"
     echo -e "      \033[2;32mWhatsApp\033[0m wa.me/6282326322300"
-	echo -e "      \033[2;32mTelegram\033[0m t.me/Newbie_Store24"
+	echo -e "      \033[2;32mTelegram\033[0m t.me/"
     echo -e "\033[1;93m────────────────────────────────────────────\033[0m"
     sleep 10
 	reboot
@@ -61,7 +61,7 @@ function baris_panjang() {
   echo -e "\033[5;36m ◇━━━━━━━━━━━━━━━━━◇ \033[0m"
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}         $nama      ${Xark} "
@@ -268,7 +268,7 @@ PAYLOADHANCED="HEAD / HTTP/1.1[crlf]Host: Masukan_Bug[crlf][crlf]PATCH / HTTP/1.
 
 # Details ACcount
 function Details_Ssh(){
-Newbie_Banner
+_Banner
 echo -e "  \033[37;1;7mSSH OPENVPN\033[0m"
 baris_panjang
 echo -e "\033[3;37m Remark      : $user \033[0m"
@@ -313,7 +313,7 @@ echo -e "\033[33m Expiry in  : $expe \033[0m"
 }
 
 
-Newbie_Banner
+_Banner
 Details_Ssh
 Copy_Faste
 Details_Payload

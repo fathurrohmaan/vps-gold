@@ -50,7 +50,7 @@ echo -e "${Xark}"
 echo ""
 echo ""
 echo ""
-echo -e "${BlueCyan} Thanks, Newbie Store ${Xark} "
+echo -e "${BlueCyan} Thanks,  ${Xark} "
 echo ""
 echo -e "${BlueCyan}===========================================${Xark}"
 }

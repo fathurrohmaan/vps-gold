@@ -16,7 +16,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}           $nama      ${Xark} "
@@ -71,7 +71,7 @@ grep -E "^### " "/etc/xray/config.json" | cut -d ' ' -f 2-3 | column -t | sort |
 
 
 function change_vmess_quota() {
-Newbie_Banner
+_Banner
 baris_panjang
 Daftar_Account
 baris_panjang
@@ -107,7 +107,7 @@ Loading_Succes
       new_quota_bytes=$((new_quota * 1024 * 1024 * 1024))
       echo "${new_quota_bytes}" > "${quota_file}"
 
-Newbie_Banner
+_Banner
 baris_panjang
 echo -e "${GreenBe} Succesfully ${Xark} "
 echo ""
@@ -134,7 +134,7 @@ baris_panjang
     fi
   else
 
-Newbie_Banner
+_Banner
 baris_panjang
 echo ""
        echo -e "${Red} File kuota is Wrong Username :  $user ${Xark} "

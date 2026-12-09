@@ -62,7 +62,7 @@ function baris_panjang() {
   echo -e "\033[5;36m ◇━━━━━━━━━━━━━━━━━◇ \033[0m"
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "\033[95;1m     $nama       \033[0m"
@@ -96,7 +96,7 @@ loading() {
   printf "    \b\b\b\b"
 }
 
-Newbie_Banner
+_Banner
   echo -e ""
   echo -e " Just input a number for \033[2;32mLimit IP\033[0m"
   echo -e ""
@@ -277,7 +277,7 @@ PAYLOADHANCED="HEAD / HTTP/1.1[crlf]Host: Masukan_Bug[crlf][crlf]PATCH / HTTP/1.
 
 # Details ACcount
 function Details_Ssh(){
-Newbie_Banner
+_Banner
 echo -e "  \033[37;1;7mSSH OPENVPN\033[0m"
 baris_panjang
 echo -e "\033[3;37m Remark      : $Login \033[0m"
@@ -323,7 +323,7 @@ echo -e "\033[33m Expiry in  : $expe \033[0m"
 }
 
 
-Newbie_Banner
+_Banner
 Details_Ssh
 Copy_Faste
 Details_Payload

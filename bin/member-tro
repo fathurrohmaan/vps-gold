@@ -17,7 +17,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}           $nama      ${Xark} "
@@ -70,7 +70,7 @@ clear
 
 
 clear
-Newbie_Banner
+_Banner
 baris_panjang
 	
 	grep -E "^#! " "/etc/xray/config.json" | cut -d ' ' -f 2-3 | column -t | sort | uniq

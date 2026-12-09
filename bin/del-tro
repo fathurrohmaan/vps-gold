@@ -32,7 +32,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}           $nama      ${Xark} "
@@ -97,7 +97,7 @@ Loading_Succes
 	rm -rf /var/www/html/trojan-$user.txt
     systemctl restart xray > /dev/null 2>&1
     clear
-    Newbie_Banner
+    _Banner
     baris_panjang
     echo -e "${GreenBe} Successfully ${Xark} "
     echo ""

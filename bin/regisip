@@ -44,7 +44,7 @@ if [[ -n "$data_ip" || "$data_ip" -gt 0 ]]; then
     echo -e "     \033[0;33mBuy access permissions for scripts\033[0m"
     echo -e "             \033[0;33mContact Admin :\033[0m"
     echo -e "      \033[2;32mWhatsApp\033[0m wa.me/6282326322300"
-	echo -e "      \033[2;32mTelegram\033[0m t.me/newbie_store24"
+	echo -e "      \033[2;32mTelegram\033[0m t.me/"
     echo -e "\033[1;93m────────────────────────────────────────────\033[0m"
     sleep 4
 exit && menu
@@ -99,7 +99,7 @@ clear
     fi
 
     echo -e ""
-    read -p "Input Username IP (Example : NEWBIE_STORE) : " name
+    read -p "Input Username IP (Example : ) : " name
     echo -e ""
     read -p "Input waktu expired:" exp
 clear

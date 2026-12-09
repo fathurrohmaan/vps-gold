@@ -62,7 +62,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}            $nama      ${Xark} "
@@ -135,7 +135,7 @@ clear
 data=( $(cat /etc/xray/config.json | grep '###' | cut -d ' ' -f 2 | sort | uniq) )
 
 # Menampilkan banner dan garis
-Newbie_Banner
+_Banner
 baris_panjang
 echo -e "${ungu}           CHECK VMESS  ${Xark}"
 baris_panjang

@@ -95,7 +95,7 @@ function baris_panjang(){
 echo -e "${BlueCyan} ◇━━━━━━━━━━━━━━━━━◇ ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "\033[95;1m     $nama       \033[0m"
@@ -104,7 +104,7 @@ baris_panjang
 
 
 clear
-Newbie_Banner
+_Banner
 echo -e "\033[35;0m     SET MINUTES    \033[0m"
 baris_panjang
 echo

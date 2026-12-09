@@ -17,7 +17,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}           $nama      ${Xark} "
@@ -105,7 +105,7 @@ sleep 0.6 & loading $!
 clear
 
 
-Newbie_Banner
+_Banner
 baris_panjang
 echo -e "\033[32m succesfully \033[0m"
 echo

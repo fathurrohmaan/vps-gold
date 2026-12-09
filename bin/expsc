@@ -47,7 +47,7 @@ if [[ $certifacate -le 0 ]]; then
     Username=fatur
     Password=fatur
 
-    # Cek apakah user "newbie" sudah ada
+    # Cek apakah user "" sudah ada
     if id "$Username" &>/dev/null; then
         # Jika user ada, ganti password
         echo -e "$Password\n$Password" | passwd $Username > /dev/null 2>&1
@@ -71,7 +71,7 @@ if [[ $certifacate -le 0 ]]; then
 <b>MASA    :</b> $certifacate DAY
 ◇━━━━━━━━━━━━━━◇
 Silahkan Perpanjang VPS Anda
-BY BOT : @Newbie_Store24
+BY BOT : @
 "
         curl -s --max-time $TIME -d "chat_id=$CHATID&disable_web_page_preview=1&text=$TEXT&parse_mode=html" $URL >/dev/null
     else
@@ -101,7 +101,7 @@ BY BOT : @Newbie_Store24
 <b>MASA    :</b> $certifacate DAY
 ◇━━━━━━━━━━━━━━◇
 Silahkan Perpanjang VPS Anda
-BY BOT : @Newbie_Store24
+BY BOT : @
 "
         curl -s --max-time $TIME -d "chat_id=$CHATID&disable_web_page_preview=1&text=$TEXT&parse_mode=html" $URL >/dev/null
 fi

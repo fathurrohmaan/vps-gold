@@ -81,7 +81,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}           $nama      ${Xark} "
@@ -144,7 +144,7 @@ unzip kyt.zip
 }
 MYIP=$(wget -qO- ipinfo.io/ip);
 clear
-Newbie_Banner
+_Banner
 baris_panjang
 echo -e "${ungu}         • MENU BOT PANEL •         ${Xark}"
 baris_panjang

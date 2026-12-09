@@ -25,7 +25,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}           $nama      ${Xark} "
@@ -80,7 +80,7 @@ clear
 
 NUMBER_OF_CLIENTS=$(grep -c -E "^#& " "/etc/xray/config.json")
 	if [[ ${NUMBER_OF_CLIENTS} == '0' ]]; then
-        Newbie_Banner
+        _Banner
 		baris_panjang
 		echo ""
 		echo -e "${Red}  Name Is wrong !! ${Xark} "
@@ -119,7 +119,7 @@ Loading_Succes
 	rm -rf /var/www/html/vless-$user.txt
     systemctl restart xray > /dev/null 2>&1
     clear
-    Newbie_Banner
+    _Banner
     baris_panjang
     echo -e "${GreenBe} Successfully ${Xark} "
     echo ""

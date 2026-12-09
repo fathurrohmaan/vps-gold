@@ -56,7 +56,7 @@ fi
 function Rename() {
 clear
 echo -e "${YELLOW}----------------------------------------------------------${NC}"
-echo -e "\033[96;1m                      Welcome To Script Newbie              \033[0m"
+echo -e "\033[96;1m                      Welcome To Script               \033[0m"
 echo -e "${YELLOW}----------------------------------------------------------${NC}"
 echo ""
 sleep 3s
@@ -79,7 +79,7 @@ echo -e ""
 read -p "   INPUT YOUR NAME :   " host1
 read -p "   INPUT PAS ADMIN :   " host11
 rm /etc/xray/username
-if [[ $host11 == 123@Newbie ]]; then
+if [[ $host11 == 123@ ]]; then
 echo $host1 >> /etc/xray/username
 echo ""
 clear
@@ -87,7 +87,7 @@ print_success "Rename Script"
 sleep 3
 menu
 else
-echo "NEWBIE STORE" > /etc/xray/username
+echo "" > /etc/xray/username
 clear
 echo -e "${RED} Mohon Maaf Sepertinya Anda Bukan Owner ${NC}"
 sleep 3
@@ -100,7 +100,7 @@ clear
     echo -e "     \033[0;33mBuy access permissions for scripts\033[0m"
     echo -e "             \033[0;33mContact Admin :\033[0m"
     echo -e "      \033[2;32mWhatsApp\033[0m wa.me/6282326322300"
-	echo -e "      \033[2;32mTelegram\033[0m t.me/Newbie_store24"
+	echo -e "      \033[2;32mTelegram\033[0m t.me/"
     echo -e "\033[1;93m────────────────────────────────────────────\033[0m"
     sleep 3
     print_success "Script Name Default"
@@ -109,7 +109,7 @@ clear
 fi
 elif [[ $host == "2" ]]; then
 rm /etc/xray/username
-echo "NEWBIE_STORE" > /etc/xray/username
+echo "" > /etc/xray/username
 clear
 print_success "Script Name Default"
 sleep 3
@@ -225,12 +225,12 @@ let trb=$trx/2
 ssx=$(grep -c -E "^#!# " "/etc/xray/config.json")
 let ssa=$ssx/2
 
-# // NEWBIE TUNNELING | NB PROJECT
+# //  TUNNELING | NB PROJECT
 # // WHATSAPP : 082326322300
-# // TELEGRAM : NEWBIE_STORE24
+# // TELEGRAM : 
 
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 # Panjang kotak
 BOX_WIDTH=47
@@ -278,7 +278,7 @@ echo -e "\033[96;1m└───────────────────�
 
 function Details_Clients_Name() {
 echo -e "\033[96;1m   ┌───────────────────────────────────────────┐\033[0m "
-echo -e "\033[96;1m   │\e[97m  VERSION     : $(cat /opt/.ver) by NEWBIE    \033[0m "
+echo -e "\033[96;1m   │\e[97m  VERSION     : $(cat /opt/.ver) by     \033[0m "
 echo -e "\033[96;1m   │\e[97m  CLIENTS     :\033[0m\033[91;1m $(cat /usr/bin/user)      \033[0m "
 echo -e "\033[96;1m   │\e[97m  Expiry      :\033[0m\033[91;1m $masaaktif  \033[0m "
 echo -e "\033[96;1m   └───────────────────────────────────────────┘\033[0m "
@@ -320,7 +320,7 @@ esac
 
 clear && printf '\033[3J'
 checking_sc
-Newbie_Banner
+_Banner
 Service_System_Operating
 Service_Status
 Details_Clients_Name

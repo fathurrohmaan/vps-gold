@@ -1,6 +1,6 @@
 [Unit]
 Description=SSH OHP Redirection Service
-Documentation=https://t.me/newbie_store24
+Documentation=https://github.com/fathurrohmaan/vps-gold
 After=network.target nss-lookup.target
 
 [Service]

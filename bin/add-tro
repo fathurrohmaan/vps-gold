@@ -62,7 +62,7 @@ function baris_panjang() {
   echo -e "\033[5;36m ◇━━━━━━━━━━━━━━━━━◇ \033[0m"
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "\033[95;1m     $nama       \033[0m"
@@ -99,7 +99,7 @@ loading() {
 
 until [[ $user =~ ^[a-zA-Z0-9_]+$ && ${CLIENT_EXISTS} == '0' ]]; do
   # // Create Title account
-  Newbie_Banner
+  _Banner
   baris_panjang
   echo -e " \033[37mJust input a number for-\033[0m"
   echo -e " \033[32mQuota Limit\033[0m"
@@ -115,7 +115,7 @@ until [[ $user =~ ^[a-zA-Z0-9_]+$ && ${CLIENT_EXISTS} == '0' ]]; do
 
   if grep -i -w -q "$user" /etc/xray/config.json; then
     clear
-    Newbie_Banner
+    _Banner
     baris_panjang
     echo ""
     echo -e "\033[91m Name Salah: Username sudah terdaftar, silakan gunakan nama lain. \033[0m"
@@ -328,7 +328,7 @@ echo -e " \033[33mDays in     : $masaaktif Day \033[0m "
 echo -e " \033[33mExpiry in   : $expe \033[0m "
 }
 
-Newbie_Banner
+_Banner
 Details_Account
 Link_Json
 Details_Expiry

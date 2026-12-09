@@ -31,7 +31,7 @@ Xark='\e[0m'
 BG_BLU="\033[44;1m" # BG BIRU
 nama=$(cat /etc/xray/username)
 clear
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "\033[95;1m     $nama       \033[0m"
@@ -143,7 +143,7 @@ case $NB in
 7) clear ; Factreset ;;
 8) clear ; nano /etc/xray/.bug_optr;;
 9) clear ; cf ;;
-10) clear ; wget -q https://raw.githubusercontent.com/FaturRoh2112/newbie/main/Fls/nameserver && chmod +x nameserver && ./nameserver && reset ;;
+10) clear ; wget -q https://raw.githubusercontent.com/FaturRoh2112//main/Fls/nameserver && chmod +x nameserver && ./nameserver && reset ;;
 11) clear ; nano /etc/issue.net ;;
 12) clear ; change-domain ;;
 13) clear ; fixhap ;;

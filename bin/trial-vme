@@ -64,7 +64,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ◇━━━━━━━━━━━━━━━━━◇ ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "\033[95;1m     $nama       \033[0m"
@@ -119,7 +119,7 @@ clear
 
 
 domain=$(cat /etc/xray/domain)
-Newbie_Banner
+_Banner
 echo ""
 read -p "  Minutes      :    " waktu_ekspirasi_menit
 
@@ -380,7 +380,7 @@ echo -e "${yellow} Expiry in     : $waktu_ekspirasi_menit Minutes ${Xark} "
 }
 
 
-Newbie_Banner
+_Banner
 Details_Account
 Link_Json
 Details_Expiry

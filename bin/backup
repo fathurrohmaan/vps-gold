@@ -90,7 +90,7 @@ Tanggal : $date
 Link Backup   : $link
 ◇━━━━━━━━━━━━━━◇
 Silahkan copy Link dan restore di VPS baru
-BY BOT : @Newbie_Store24" https://api.telegram.org/bot$KEY/sendDocument &> /dev/null
+BY BOT : @" https://api.telegram.org/bot$KEY/sendDocument &> /dev/null
 echo ""
 rm -r /root/$IP.zip
 clear

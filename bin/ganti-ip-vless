@@ -15,7 +15,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}           $nama      ${Xark} "
@@ -73,7 +73,7 @@ grep -E "^#& " "/etc/xray/config.json" | cut -d ' ' -f 2-3 | column -t | sort | 
 }
 
 clear
-Newbie_Banner
+_Banner
 baris_panjang
 Daftar_User_Vless
 baris_panjang
@@ -96,7 +96,7 @@ Loading_Succes
 
   # Validasi jika masukan kosong
   if [ -z "$new_iplimit" ]; then
-Newbie_Banner
+_Banner
 baris_panjang
     echo -e "${Red} GAGAL !! ${Xark} "
 baris_panjang
@@ -104,7 +104,7 @@ Sc_Credit
   else
     echo "$new_iplimit" > "$limit_file"
     
-    Newbie_Banner
+    _Banner
     baris_panjang
     echo -e "${GreenBe} Succesfully ${Xark} "
     echo ""

@@ -49,7 +49,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}         $nama      ${Xark} "
@@ -83,7 +83,7 @@ echo -n > /tmp/other.txt
 data=( `cat /etc/xray/config.json | grep '^#!' | cut -d ' ' -f 2 | sort | uniq`);
 
 echo -e ""
-Newbie_Banner
+_Banner
 baris_panjang
 echo -e "${ungu}           CHECK TROJAN  ${Xark} "
 baris_panjang

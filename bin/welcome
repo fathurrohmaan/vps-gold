@@ -199,7 +199,7 @@ else
 bwbln=${bulan2}
 fi
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 # Panjang kotak
 BOX_WIDTH=47
@@ -284,7 +284,7 @@ echo -e "\033[96;1m ————————————————————
 
 clear && printf '\033[3J'
 checking_sc
-Newbie_Banner
+_Banner
 Service_System_Operating
 Service_Status
 List_All_Account

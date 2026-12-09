@@ -41,7 +41,7 @@ checking_sc() {
     echo -e "     \033[0;33mBuy access permissions for scripts\033[0m"
     echo -e "             \033[0;33mContact Admin :\033[0m"
     echo -e "      \033[2;32mWhatsApp\033[0m wa.me/6282326322300"
-	echo -e "      \033[2;32mTelegram\033[0m t.me/Newbie_Store24"
+	echo -e "      \033[2;32mTelegram\033[0m t.me/"
     echo -e "\033[1;93m────────────────────────────────────────────\033[0m"
     sleep 10
 	reboot
@@ -61,7 +61,7 @@ function baris_panjang() {
   echo -e "\033[5;36m ◇━━━━━━━━━━━━━━━━━◇ \033[0m"
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}         $nama      ${Xark} "
@@ -335,7 +335,7 @@ curl -s --max-time $TIME -d "chat_id=$CHATID&disable_web_page_preview=1&text=$TE
 fi
 
 clear
-Newbie_Banner
+_Banner
 function Details_Account() {
 echo -e "\033[37m VLESS XRAY \033[0m"
 baris_panjang
@@ -370,7 +370,7 @@ baris_panjang
 echo -e "\033[33m Days in    : $masaaktif Day \033[0m "
 echo -e "\033[33m Expiry     : $expe \033[0m "
 }
-Newbie_Banner
+_Banner
 Details_Account
 Link_Json
 Details_Expiry

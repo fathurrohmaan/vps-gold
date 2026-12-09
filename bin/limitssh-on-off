@@ -62,7 +62,7 @@ function baris_panjang() {
   echo -e "\033[5;36m ———————————————————————————————————————\033[0m"
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "\033[95;1m           Sabdo Palon       \033[0m"
@@ -150,7 +150,7 @@ sleep 3 & loading $!
     chmod 644 "$CRON_FILE"
     
 clear
-Newbie_Banner
+_Banner
 baris_panjang
 echo
 echo -e "\e[32m succesfully \033[0m"
@@ -166,7 +166,7 @@ Lt-on-off
 
 stop_cron() {
     rm -f "$CRON_FILE"
-    Newbie_Banner
+    _Banner
     baris_panjang
     echo
     echo -e "\033[32m succesfully \033[0m"
@@ -181,7 +181,7 @@ stop_cron() {
 
 function Environment(){
 clear
-Newbie_Banner
+_Banner
 baris_panjang
 check_cron_status
 baris_panjang

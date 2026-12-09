@@ -19,7 +19,7 @@ function baris_panjang() {
   echo -e "${BlueCyan} ——————————————————————————————————— ${Xark} "
 }
 
-function Newbie_Banner() {
+function _Banner() {
 clear
 baris_panjang
 echo -e "${ungu}            $nama      ${Xark} "
@@ -100,7 +100,7 @@ limit_file="/etc/kyt/limit/ssh/ip/$user"
 # Validasi apakah file batasan IP sudah ada
 if [ -e "$limit_file" ]; then
   current_iplimit=$(cat "$limit_file")
-  Newbie_Banner
+  _Banner
   baris_panjang
   echo -e "${Cyan} Before ${Xark} "
   echo -e ""
@@ -120,7 +120,7 @@ Loading_Succes
     echo -e "${White} Invallid !! "
   else
     echo "$new_iplimit" > "$limit_file"
-    Newbie_Banner
+    _Banner
     baris_panjang
     echo -e "${GreenBe} Succesfully ${Xark} "
     echo -e ""
@@ -135,7 +135,7 @@ Loading_Succes
   fi
 else
 
-Newbie_Banner
+_Banner
 baris_panjang
   echo -e "${Red} Sorry ${Xark} "
 echo ""

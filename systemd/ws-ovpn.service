@@ -1,6 +1,6 @@
 [Unit]
-Description=Proxy Mod By NEWBIE STORE
-Documentation=https://t.me/newbie_store24
+Description=Proxy Mod 
+Documentation=https://github.com/fathurrohmaan/vps-gold
 After=network.target nss-lookup.target
 
 [Service]
